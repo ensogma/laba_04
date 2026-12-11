@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algolab-mini"
+version = "1.0.0"
+description = "Алгоритмический мини-пакет для лабораторной работы"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+algolab-bench = "algolab.benchmark:main"
+
+[tool.setuptools]
+packages = ["algolab"]
